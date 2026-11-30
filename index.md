@@ -47,3 +47,7 @@ DamiNote does not use advertising or cross-app tracking. We do not sell your per
 - Contact us to ask about access, correction, deletion, or other rights that apply where you live. Please do not send sensitive information by email.
 
 DamiNote is not directed to children under 13. We post updates to this policy here and update its effective date.
+
+## Data sources and credits
+
+See [DamiNote Data Sources and Credits](credits/) for ingredient data attribution, reuse terms, and changes.

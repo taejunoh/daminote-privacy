@@ -18,3 +18,7 @@ Try searching by brand and product name, or scan the barcode. Match the result t
 ## Your data
 
 Privacy controls are in **Settings → Privacy**. You can change your sharing choices and request deletion of data associated with the app's anonymous account. See the [DamiNote Privacy Policy](../) for details.
+
+## Ingredient data credits
+
+See [DamiNote Data Sources and Credits](../credits/) for sources, reuse terms, and changes.
